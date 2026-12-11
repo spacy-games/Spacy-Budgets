@@ -1,0 +1,790 @@
+{
+  "working": {
+    "http://budgets.spacy.games:3000/fr": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 125440,
+        "friendlyValue": "122.5 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 900894,
+        "friendlyValue": "879.8 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 261685,
+        "friendlyValue": "255.6 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 119932,
+        "friendlyValue": "117.1 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 257694,
+        "friendlyValue": "251.7 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1676427,
+        "friendlyValue": "1.6 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 148,
+        "friendlyValue": 148,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 84,
+        "friendlyValue": 84,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 33,
+        "friendlyValue": 33,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 4,
+        "friendlyValue": 4,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/faq": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 106650,
+        "friendlyValue": "104.2 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 863634,
+        "friendlyValue": "843.4 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 262493,
+        "friendlyValue": "256.3 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 119932,
+        "friendlyValue": "117.1 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 257694,
+        "friendlyValue": "251.7 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1613074,
+        "friendlyValue": "1.5 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 136,
+        "friendlyValue": 136,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 83,
+        "friendlyValue": 83,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 32,
+        "friendlyValue": 32,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 4,
+        "friendlyValue": 4,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/news": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 78625,
+        "friendlyValue": "76.8 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 860941,
+        "friendlyValue": "840.8 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 261141,
+        "friendlyValue": "255.0 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 119932,
+        "friendlyValue": "117.1 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 257694,
+        "friendlyValue": "251.7 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1578940,
+        "friendlyValue": "1.5 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 125,
+        "friendlyValue": 125,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 82,
+        "friendlyValue": 82,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 33,
+        "friendlyValue": 33,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 4,
+        "friendlyValue": 4,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/codex": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 97112,
+        "friendlyValue": "94.8 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 918814,
+        "friendlyValue": "897.3 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 310600,
+        "friendlyValue": "303.3 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 88936,
+        "friendlyValue": "86.9 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 296853,
+        "friendlyValue": "289.9 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1715994,
+        "friendlyValue": "1.6 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 138,
+        "friendlyValue": 138,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 81,
+        "friendlyValue": 81,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 35,
+        "friendlyValue": 35,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 4,
+        "friendlyValue": 4,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/codex/economy/metal": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 178271,
+        "friendlyValue": "174.1 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 944899,
+        "friendlyValue": "922.8 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 326460,
+        "friendlyValue": "318.8 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 131648,
+        "friendlyValue": "128.6 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 296853,
+        "friendlyValue": "289.9 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1930458,
+        "friendlyValue": "1.8 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 162,
+        "friendlyValue": 162,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 92,
+        "friendlyValue": 92,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 45,
+        "friendlyValue": 45,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 6,
+        "friendlyValue": 6,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/codex/combat/ships": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 168244,
+        "friendlyValue": "164.3 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 941346,
+        "friendlyValue": "919.3 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 328186,
+        "friendlyValue": "320.5 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 88936,
+        "friendlyValue": "86.9 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 296853,
+        "friendlyValue": "289.9 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1827244,
+        "friendlyValue": "1.7 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 163,
+        "friendlyValue": 163,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 92,
+        "friendlyValue": 92,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 49,
+        "friendlyValue": 49,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 4,
+        "friendlyValue": 4,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ],
+    "http://budgets.spacy.games:3000/fr/codex/planets/planet-types": [
+      {
+        "metric": "Cumulative Layout Shift",
+        "type": "googleWebVitals",
+        "value": 0,
+        "friendlyValue": 0,
+        "limit": 0.1,
+        "friendlyLimit": 0.1,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "HTML Content Size",
+        "type": "contentSize",
+        "value": 158995,
+        "friendlyValue": "155.3 KB",
+        "limit": 194560,
+        "friendlyLimit": "190.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Content Size",
+        "type": "contentSize",
+        "value": 943088,
+        "friendlyValue": "921.0 KB",
+        "limit": 1048576,
+        "friendlyLimit": "1.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Content Size",
+        "type": "contentSize",
+        "value": 322711,
+        "friendlyValue": "315.1 KB",
+        "limit": 348160,
+        "friendlyLimit": "340.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Content Size",
+        "type": "contentSize",
+        "value": 98692,
+        "friendlyValue": "96.4 KB",
+        "limit": 153600,
+        "friendlyLimit": "150.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JSON Content Size",
+        "type": "contentSize",
+        "value": 372219,
+        "friendlyValue": "363.5 KB",
+        "limit": 376832,
+        "friendlyLimit": "368.0 KB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Content Size",
+        "type": "contentSize",
+        "value": 1899384,
+        "friendlyValue": "1.8 MB",
+        "limit": 2048000,
+        "friendlyLimit": "2.0 MB",
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Total Requests",
+        "type": "requests",
+        "value": 163,
+        "friendlyValue": 163,
+        "limit": 190,
+        "friendlyLimit": 190,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "JavaScript Requests",
+        "type": "requests",
+        "value": 91,
+        "friendlyValue": 91,
+        "limit": 115,
+        "friendlyLimit": 115,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "CSS Requests",
+        "type": "requests",
+        "value": 48,
+        "friendlyValue": 48,
+        "limit": 60,
+        "friendlyLimit": 60,
+        "limitType": "max",
+        "status": "working"
+      },
+      {
+        "metric": "Font Requests",
+        "type": "requests",
+        "value": 5,
+        "friendlyValue": 5,
+        "limit": 8,
+        "friendlyLimit": 8,
+        "limitType": "max",
+        "status": "working"
+      }
+    ]
+  },
+  "failing": {},
+  "error": {}
+}
